@@ -1,0 +1,46 @@
+.btn{
+    padding: 8px 20px 8px 20px;
+}
+
+.btn-green{
+    background-color: rgb(117, 247, 17);
+    color: white;
+}
+
+.btn-green:hover{
+    background-color: rgb(111, 247, 8);
+    color: white;
+}
+
+.shadow-all {
+    box-shadow: 0 0 20px rgba(184, 183, 183, 0.25);
+}
+
+.footer-link a{
+    text-decoration: none;
+    color: black;
+    opacity: 0.6;
+    margin-top: 2px;
+}
+
+.footer-link a:hover{
+    opacity: 1;
+}
+
+#title::placeholder {
+    color: #6c757d;
+    font-style: italic;
+}
+
+.genres i{
+    color: rgb(111, 247, 8);
+    font-size: 25px;
+}
+
+.pro i{
+    color: rgb(111, 247, 8);
+}
+
+.green-icon{
+    color: rgb(111, 247, 8);
+}

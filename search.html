@@ -1,0 +1,147 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Movie Search - Search</title>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css" rel="stylesheet"
+        integrity="sha384-sRIl4kxILFvY47J16cr9ZwB07vP4J8+LH7qKQnuqkuIAvNWLzeN8tE5YBujZqJLB" crossorigin="anonymous">
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.1/css/all.min.css"
+        integrity="sha512-2SwdPD6INVrV/lHTZbO2nodKhrnDdJK9/kg2XD1r9uGqPo1cUbujc+IYdlYdEErWNu69gVcYgdxlmVmzTWnetw=="
+        crossorigin="anonymous" referrerpolicy="no-referrer" />
+</head>
+<body>
+    <!-- navbar start  -->
+    <nav class="navbar navbar-expand-lg">
+        <div class="container">
+            <a class="navbar-brand fw-bold" href="/">MovieSearch</a>
+            <button class="navbar-toggler" type="button" data-bs-toggle="collapse"
+                data-bs-target="#navbarSupportedContent" aria-controls="navbarSupportedContent" aria-expanded="false"
+                aria-label="Toggle navigation">
+                <span class="navbar-toggler-icon"></span>
+            </button>
+            <div class="collapse navbar-collapse" id="navbarSupportedContent">
+                <ul class="navbar-nav me-auto ms-5 mb-2 mb-lg-0 gap-4">
+                    <li class="nav-item">
+                        <a class="nav-link fw-medium"href="/">Home</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link fw-medium" href="/about.html">About</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link fw-medium" href="/pricing.html">Pricing</a>
+                    </li>
+                </ul>
+            </div>
+        </div>
+    </nav>
+    <!-- navbar end  -->
+    <!-- main start  -->
+    <div class="container-fluid">
+        <div class="shadow-all rounded-5 mx-5 mt-2">
+            <div class="row p-5">
+                <h1 class="fs-4 fw-bold text-center">Search Movie</h1>
+                <form id="searchForm"
+                    class="d-flex align-items-center justify-content-center gap-3 flex-wrap mt-3 needs-validation"
+                    novalidate action="" method="post">
+                    <div class="d-flex flex-wrap">
+                        <input type="text" name="title" id="title"
+                            class="form-control rounded-pill ps-5 py-2 shadow-all" placeholder="Search for movie titles"
+                            required>
+                    </div>
+                    <button type="submit" class="btn btn-green rounded-pill px-4">Find</button>
+                </form>
+                <div id="movieCard" class="d-none d-flex justify-content-center mt-5">
+                    <div class="row">
+                        <div class="col-12 col-md-4 text-center text-lg-start p-lg-5">
+                            <img id="moviePoster" src="/images/trending.jpg" class="img-fluid rounded-4"
+                                alt="movie poster">
+                        </div>
+                        <div class="col-12 col-md-8 mt-5">
+                            <h5 id="movieTitle" class="fw-bold mb-1">Title</h5>
+                            <p><span class="fw-bold opacity-75">Year</span> : <span id="movieYear"></span></p>
+                            <p><span class="fw-bold opacity-75">Plot</span> : <span id="moviePlot"></span></p>
+                            <p><span class="fw-bold opacity-75">Rated</span> : <span id="movieRated"></span></p>
+                            <p><span class="fw-bold opacity-75">Released</span> : <span id="movieReleased"></span>
+                            </p>
+                            <p><span class="fw-bold opacity-75">Runtime</span> : <span id="movieRuntime"></span></p>
+                            <p><span class="fw-bold opacity-75">Genre</span> : <span id="movieGenre"></span></p>
+                            <p><span class="fw-bold opacity-75">Director</span> : <span id="movieDirector"></span>
+                            </p>
+                            <p><span class="fw-bold opacity-75">Writer</span> : <span id="movieWriter"></span></p>
+                            <p><span class="fw-bold opacity-75">Actors</span> : <span id="movieActors"></span></p>
+                            <p><span class="fw-bold opacity-75">Language</span> : <span id="movieLanguage"></span>
+                            </p>
+                            <p><span class="fw-bold opacity-75">Country</span> : <span id="movieCountry"></span></p>
+                            <p><span class="fw-bold opacity-75">Awards</span> : <span id="movieAwards"></span></p>
+                            <p><span class="fw-bold opacity-75">Type</span> : <span id="movieType"></span></p>
+                            <p><span class="fw-bold opacity-75">BoxOffice</span> : <span id="movieBoxOffice"></span>
+                            </p>
+                            <p><span class="fw-bold opacity-75">Rating</span> : <span id="movieRating"></span></p>
+                            <button type="reset" id="reset" class="btn btn-green rounded-pill">Reset</button>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            <div class="px-5 pb-5 border-top">
+                <h1 class="fw-bold fs-4 my-5 text-center text-lg-start">Genres</h1>
+                <div class="genres d-flex flex-wrap justify-content-center gap-4 mt-3">
+                    <p><i class="fa-solid fa-heart me-2"></i>Romance</p>
+                    <p><i class="fa-regular fa-face-grin-beam me-2"></i>Comedy</p>
+                    <p><i class="fa-solid fa-flask-vial me-2"></i>Science Fiction</p>
+                    <p><i class="fa-solid fa-landmark-dome me-2"></i>Historical</p>
+                    <p><i class="fa-solid fa-house-chimney-window me-2"></i>Family</p>
+                    <p><i class="fa-solid fa-user-ninja me-2"></i>Action</p>
+                    <p><i class="fa-solid fa-child-reaching me-2"></i>Drama</p>
+                    <p><i class="fa-solid fa-ghost me-2"></i>Horror</p>
+                    <p><i class="fa-solid fa-people-robbery me-2"></i>Crime</p>
+                    <p><i class="fa-solid fa-book me-2"></i>Documentary</p>
+                    <p><i class="fa-solid fa-person-shelter me-2"></i>Animated</p>
+                    <p><i class="fa-solid fa-person-through-window me-2"></i>Thriller</p>
+                    <p><i class="fa-solid fa-book-atlas me-2"></i>Biography</p>
+                    <p><i class="fa-brands fa-redhat me-2"></i>Mystery</p>
+                    <p><i class="fa-brands fa-space-awesome me-2"></i>Adventure</p>
+                    <p><i class="fa-solid fa-atom me-2"></i>Sci-Fi</p>
+                </div>
+            </div>
+        </div>
+    </div>
+    <!-- main end  -->
+    <!-- footer start  -->
+    <div class="container-fluid">
+        <div class="row footer-link shadow-all mt-5 p-5">
+            <div class="col-5">
+                <p class="fw-bold fs-5" href="#">MovieFinder</p>
+                <div class="mt-auto">
+                    <p>Follow us</p>
+                    <a href="#"><i class="fa-brands fa-instagram fs-5"></i></a>
+                    <a href="#"><i class="fa-brands fa-youtube fs-5"></i></a>
+                    <a href="#"><i class="fa-brands fa-facebook fs-5"></i></a>
+                </div>
+            </div>
+            <div class="col-7 d-flex flex-wrap justify-content-between text-center px-lg-5">
+                <div class="col-12 col-md-4">
+                    <p class="fw-medium mb-0 mb-md-2">Company</p>
+                    <a href="/about.html" class="d-block">About Us</a>
+                    <a href="/pricing.html" class="d-block">Pricing</a>
+                </div>
+                <div class="col-12 col-md-4 mt-4 mt-md-0">
+                    <p class="fw-medium mb-0 mb-md-2">Community</p>
+                    <a href="#" class="d-block">Advertising</a>
+                    <a href="#" class="d-block">Community</a>
+                </div>
+                <div class="col-12 col-md-4 mt-4 mt-md-0">
+                    <p class="fw-medium mb-0 mb-md-2">Help</p>
+                    <a href="/support.html" class="d-block">Support</a>
+                </div>
+            </div>
+        </div>
+    </div>
+    <!-- footer end  -->
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/js/bootstrap.bundle.min.js"
+        integrity="sha384-FKyoEForCGlyvwx9Hj09JcYn3nv7wiPVlz7YYwJrWVcXK/BmnVDxM+D2scQbITxI" crossorigin="anonymous">
+    </script>
+    <script src="script.js"></script>
+</body>
+</html>
